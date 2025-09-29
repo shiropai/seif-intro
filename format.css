@@ -1,0 +1,53 @@
+.title-background {
+    background-color: rgb(70, 155, 211);
+    display: flex;
+    position: relative;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+    font-size: 28px;
+    color : rgb(255, 255, 255);
+    font-family: "標楷體";
+    font-weight: bold;
+}
+.container {
+    display: flex;
+    height: 100vh;
+    padding: 20px 0;
+}
+.pic {
+    width: 200px;
+    height: 200px;
+    border: 5px solid rgb(70, 155, 211); 
+    border-radius: 50%;        
+    overflow: hidden;           
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.content {
+    margin-left: 50px;
+    margin-top: 20px;
+    width: 200px;
+    height: 200px;
+}
+.footer-background {
+    background-color: rgb(70, 155, 211);
+    display: flex;
+    position: relative;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+    font-size: 20px;
+    color : rgb(255, 255, 255);
+    font-family: "Georgia";
+    font-weight: bold;
+}
